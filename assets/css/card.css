@@ -1,0 +1,25 @@
+.card{
+    position: absolute;
+    left: 33vw;
+    text-align: center;
+    max-width: 500px;
+    min-width: 300px;
+    border: 1px solid black;
+}
+
+.card__title{
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+/* .card__img{} */
+
+.card__text{
+    font-size: 0.9rem;
+}
+
+
+.card--bg{
+    background-color: blueviolet;
+}
+
